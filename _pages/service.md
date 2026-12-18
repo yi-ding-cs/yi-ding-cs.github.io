@@ -35,6 +35,12 @@ author_profile: true
 - *Neurocomputing*
 - *Cognitive Neurodynamics*
 
+## Conference Area Chairs / Senior Program Community
+- *ACM Multimedia (ACM MM)* — since **2027**
+- *ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)* — since **2027**
+- *International Joint Conference on Artificial Intelligence (IJCAI)* — since **2027**
+
+
 ## Conference reviewing / program community
 
 - *IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)* — since **2025**

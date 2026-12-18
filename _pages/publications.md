@@ -34,6 +34,11 @@ For citation counts and the most up-to-date record, see my [Google Scholar profi
    *IEEE Transactions on Affective Computing (TAFFC), 2022.* <span style="color:#c62828;font-weight:600;">🏆 Highly Cited (WoS)</span>  
    [Paper](https://ieeexplore.ieee.org/document/9762054) · [PDF](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9762054) · [Code](https://github.com/yi-ding-cs/TSception)
 
+6. **Adapting Single-modal EEG Foundation Models to Multimodal Affective Computing via Spectral Cross-modal Prompting**  
+   Meiyan Xu, Chuancheng Lin, Chenyu Liu, Xun Zhang, Xinliang Zhou, Peiliang Gong, Ziyu Jia, Yijie Pan, **Yi Ding**.  
+   *Information Fusion, 2026.* **Corresponding Author**  
+   [Paper](https://doi.org/10.1016/j.inffus.2026.105022)
+
 6. **Brain Foundation Models: A Survey on Advancements in Neural Signal Processing and Brain Discovery**  
    Xinliang Zhou, Chenyu Liu, Zhisheng Chen, Kun Wang, **Yi Ding**, Ziyu Jia, Qingsong Wen.  
    *IEEE Signal Processing Magazine, 2025.* **Corresponding Author**  
@@ -101,10 +106,10 @@ For citation counts and the most up-to-date record, see my [Google Scholar profi
 
 ## Conference Papers
 
-1. **Process-conditioned Pretraining with Topographic Spatial Retrieval for Large EEG Models**  
+1. **BrainPro: Process-conditioned Pretraining with Topographic Retrieval for Large EEG Models**  
    **Yi Ding**, Muyun Jiang, Weibang Jiang, Shuailei Zhang, Xinliang Zhou, Chenyu Liu, Shanglin Li, Yong Li, Cuntai Guan.  
    *The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026.*  
-   [Paper](https://arxiv.org/abs/2509.22050) · [PDF](https://arxiv.org/pdf/2509.22050) · [Code](CODE_LINK)
+   [Paper](https://arxiv.org/abs/2509.22050) · [PDF](https://arxiv.org/pdf/2509.22050) · [Code](https://github.com/yi-ding-cs/BrainPro)
 
 2. **LEAF: Language-EEG Aligned Foundation Model for Brain-Computer Interfaces**  
    Muyun Jiang, Shuailei Zhang, Zhenjie Yang, Wu Mengjin, Wei Zhang, Weibang Jiang, Chenyu Liu, Zhiwei Guo, Rui Liu, Shangen Zhang, Yong Li, **Yi Ding**, Cuntai Guan.  
@@ -165,6 +170,11 @@ For citation counts and the most up-to-date record, see my [Google Scholar profi
     **Yi Ding**, Neethu Robinson, Qiuhao Zeng, Duo Chen, Aung Aung Phyo Wai, Tih-Shih Lee, Cuntai Guan.  
     *International Joint Conference on Neural Networks (IJCNN), 2020.*  
     [Paper](https://ieeexplore.ieee.org/abstract/document/9206750) · [PDF](https://arxiv.org/pdf/2004.02965.pdf) · [Code](https://github.com/deepBrains/TSception)
+
+13. **iEEG Can Help EEG: Improving Clinical Scalp EEG Analysis through Intracranial Priors**  
+    Xianglong Bao, **Yi Ding**, Zengxiang Li, Nan Liu, Kewen Wang, Zhe Wang, Ming Jin.  
+    *33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2027.*  
+    [Paper](https://arxiv.org/abs/2611.20435) · [PDF](https://arxiv.org/pdf/2611.20435) · [Code](https://github.com/Xianglong-Bao/ReBrain)
 
 13. **DEFT: Disentanglement-Enhanced Fine-Tuning for EEG Foundation Models**  
    Yuqiu Deng, Muyun Jiang, Zongpeng Zhang, Mingqing Xiao, Yansen Wang, Peiliang Gong, Xinliang Zhou, **Yi Ding**, Ziyu Jia, Cuntai Guan, Chenyu Liu.  
